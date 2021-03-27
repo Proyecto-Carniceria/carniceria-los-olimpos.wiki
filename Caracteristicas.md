@@ -18,13 +18,13 @@ Se hizo uso de diagramas y diccionario de datos:
 
 Campos Obligatorios *
 
-### Tabla Categorías:
+1. ### Tabla Categorías:
 |           Nombre         	|     Tamaño    	|     Tipo de Dato    	|                Descripción               	|
 |:------------------------:	|:-------------:	|:-------------------:	|:----------------------------------------:	|
 |        id_categoria      	|               	|          Int        	|     Llave   primaria autoincremetable    	|
 |     descrip_categoria    	|       30      	|        Varchar      	|       Descripción   de la categoría*     	|			
 
-### Tabla proveedores:
+2. ### Tabla proveedores:
 |           Nombre          	|     Tamaño    	|     Tipo de Dato    	|                Descripción               	|
 |:-------------------------:	|:-------------:	|:-------------------:	|:----------------------------------------:	|
 |        id_proveedor       	|               	|          Int        	|     Llave   primaria autoincremetable    	|
@@ -32,7 +32,8 @@ Campos Obligatorios *
 |        nom_proveedor      	|       30      	|        Varchar      	|          Nombre   del proveedor*         	|
 |        dir_proveedor      	|       30      	|        Varchar      	|         Direccion   del proveedor*       	|
 |     contacto_proveedor    	|       30      	|        Varchar      	|         Contacto   del proveedor*        	|
-### Tabla Productos:
+
+3. ### Tabla Productos:
 |           Nombre          	|     Tamaño    	|     Tipo de Dato    	|                          Descripción                        	|
 |:-------------------------:	|:-------------:	|:-------------------:	|:-----------------------------------------------------------:	|
 |         id_producto       	|               	|          Int        	|               Llave   primaria autoincremetable             	|
@@ -42,12 +43,14 @@ Campos Obligatorios *
 |       oferta_producto     	|        2      	|         Char        	|     Escribir   ‘si o ‘no’ en caso de que este en oferta*    	|
 |     categoria_producto    	|               	|          Int        	|          Llave   foránea de categoría del producto*         	|
 |     proveedor_producto    	|               	|          Int        	|          Llave   foránea de proveedor del producto*         	|
-### Tabla tipo_documentos:
+
+4. ### Tabla tipo_documentos:
 |         Nombre        	|     Tamaño    	|     Tipo de Dato    	|                Descripción               	|
 |:---------------------:	|:-------------:	|:-------------------:	|:----------------------------------------:	|
 |      id_documento     	|               	|          Int        	|     Llave   primaria autoincremetable    	|
 |     tipo_documento    	|       30      	|        Varchar      	|           Tipo   de Documento *          	|
-### Tabla clientes:
+
+5. ### Tabla clientes:
 |          Nombre         	|     Tamaño    	|     Tipo de Dato    	|                        Descripción                       	|
 |:-----------------------:	|:-------------:	|:-------------------:	|:--------------------------------------------------------:	|
 |        id_cliente       	|               	|          Int        	|             Llave   primaria autoincremetable            	|
@@ -57,7 +60,8 @@ Campos Obligatorios *
 |       apell_cliente     	|       30      	|        Varchar      	|                  Apellidos   del cliente*                	|
 |     contacto_cliente    	|       30      	|        Varchar      	|                   Contacto   del cliente                 	|
 |      genero_cliente     	|        1      	|         Char        	|     Escriba   ‘F’ si es Femenino ‘M’ si es Masculino*    	|
-### Tabla Ventas:
+
+6. ### Tabla Ventas:
 |           Nombre          	|     Tamaño    	|     Tipo de Dato    	|                  Descripción                 	|
 |:-------------------------:	|:-------------:	|:-------------------:	|:--------------------------------------------:	|
 |          id_venta         	|               	|          Int        	|       Llave   primaria autoincremetable      	|

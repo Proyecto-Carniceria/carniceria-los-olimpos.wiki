@@ -61,7 +61,7 @@ Campos Obligatorios *
 |     contacto_cliente    	|       30      	|        Varchar      	|                   Contacto   del cliente                 	|
 |      genero_cliente     	|        1      	|         Char        	|     Escriba   ‘F’ si es Femenino ‘M’ si es Masculino*    	|
 
-6. ### Tabla Ventas:
+6. ### Tabla ventas:
 |           Nombre          	|     Tamaño    	|     Tipo de Dato    	|                  Descripción                 	|
 |:-------------------------:	|:-------------:	|:-------------------:	|:--------------------------------------------:	|
 |          id_venta         	|               	|          Int        	|       Llave   primaria autoincremetable      	|

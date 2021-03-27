@@ -1,9 +1,6 @@
 # [Carniceria los olimpos](https://github.com/Proyecto-Carniceria/carniceria-los-olimpos)
 
 
-## Descripción
-
-Aplicacion MVC en lenguaje C# en .Net framework con los siguentes análisis y requerimientos del cliente Carniceria 'Los olimpos'.
 ## Analisis
 1. El objetivo es crear una página web que permita la interaccion entre los clientes y el proveedor, para ofrecer una atencion rapida y eficaz al momento de realizar sus compras. Tambien esta diseñada para facilitar las compras desde el hogar. Por ultimo tambien se busca ofrecer un beneficio a los propietarios de la carniceria obteniendo asi una forma agil y facil de ofrecer sus productos y ofertas de forma rápida y segura a sus clientes.
    
